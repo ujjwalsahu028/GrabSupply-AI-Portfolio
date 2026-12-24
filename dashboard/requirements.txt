@@ -1,0 +1,5 @@
+streamlit==1.57.0
+numpy==2.2.6
+pandas==2.2.3
+ortools==9.12.4544
+pydantic==2.12.5

@@ -1,0 +1,13 @@
+**
+!Dockerfile
+!requirements-service.txt
+!src/
+!src/grabsupply/
+!src/grabsupply/__init__.py
+!src/grabsupply/api.py
+!src/grabsupply/monitor.py
+!src/grabsupply/serving.py
+!src/grabsupply/routing.py
+!registry/
+!registry/v1/
+!registry/v1/*.json

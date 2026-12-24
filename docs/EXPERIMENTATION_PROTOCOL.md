@@ -1,0 +1,2 @@
+# Evidence boundary
+These are historical prediction errors and an illustrative supply scenario. No intervention was assigned. Before a future incentive trial, define eligibility and consent, randomize geographically separated clusters or time blocks with washout, check spillovers and power, pre-register incremental completed rides per eligible driver and guardrails for earnings and spending. Estimate intention-to-treat effects with uncertainty at the assignment level. Not yet evaluated.

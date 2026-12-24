@@ -1,0 +1,107 @@
+{
+  "version": "boost-v1",
+  "created": "2026-12-22T11:56:43.359936+00:00",
+  "schema": [
+    "lag_24",
+    "lag_168",
+    "lag_336",
+    "lag_504",
+    "lag_672",
+    "lag_2",
+    "lag_3",
+    "lag_4",
+    "lag_25",
+    "lag_169",
+    "hour",
+    "weekday",
+    "month",
+    "weekend",
+    "sin_hour",
+    "cos_hour",
+    "mean6",
+    "std6",
+    "mean24",
+    "std24",
+    "mean168",
+    "std168",
+    "zone_41",
+    "zone_74",
+    "zone_75",
+    "zone_166"
+  ],
+  "checksums": {
+    "trees.json": "15fdbcb51803d1e14a2fc1befd082e0685b054a156934556d8776b17377d8352",
+    "q.json": "2eb613a90956618c8e07fa23aff61706e14d7a8bf91570180c92ab30d6be7ef4"
+  },
+  "data": "c244d2bff64d7cac0511b53a5e274a8cdfa18f2ee64868dafc881a2e2512770e",
+  "config": {
+    "categorical_features": "from_dtype",
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 2,
+    "learning_rate": 0.07,
+    "loss": "poisson",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 120,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "quantile": null,
+    "random_state": 42,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "metrics": {
+    "mae": 2.6086403157400677,
+    "rmse": 4.353451439609482,
+    "wape": 30.022869439409238,
+    "n": 2976,
+    "actual": 25858,
+    "peak_mae": 3.8694666468128047,
+    "zones": {
+      "41": {
+        "mae": 1.424960748598428,
+        "rmse": 2.000657638808801,
+        "wape": 46.600914151966165,
+        "n": 744,
+        "actual": 2275
+      },
+      "74": {
+        "mae": 4.265931251519555,
+        "rmse": 6.5177903683153,
+        "wape": 24.386114876147126,
+        "n": 744,
+        "actual": 13015
+      },
+      "75": {
+        "mae": 2.884600334830242,
+        "rmse": 4.586010930679624,
+        "wape": 28.046819774094356,
+        "n": 744,
+        "actual": 7652
+      },
+      "166": {
+        "mae": 1.859068928012047,
+        "rmse": 2.880006808813269,
+        "wape": 47.4330343772621,
+        "n": 744,
+        "actual": 2916
+      }
+    }
+  },
+  "status": {
+    "boost-v1": "default",
+    "mean4-v1": "validated",
+    "optimal-v1": "default",
+    "q31-v1": "challenger",
+    "torch": "research"
+  },
+  "command": "python scripts/export_model.py",
+  "verified": 2976
+}

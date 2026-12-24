@@ -1,0 +1,368 @@
+{
+  "version": "boost-v1-oct2024",
+  "cycles": 49,
+  "seeds": [
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310
+  ],
+  "scenarios": {
+    "normal": {
+      "stay": {
+        "fulfillment_pct": 51.01704545454545,
+        "wait_min": 12.347443181818182,
+        "empty_km": 0.0,
+        "utilization_pct": 66.6961383388772,
+        "net_per_hour": 3.3348069169438603,
+        "cost": 0.0,
+        "rides": 897.9,
+        "requests": 1760.0,
+        "moves": 0.0,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          8.857954545454543,
+          9.267045454545453
+        ]
+      },
+      "random": {
+        "fulfillment_pct": 51.09090909090909,
+        "wait_min": 12.336363636363636,
+        "empty_km": 686.0,
+        "utilization_pct": 66.7933304282553,
+        "net_per_hour": 3.2377489759887674,
+        "cost": 274.40000000000003,
+        "rides": 899.2,
+        "requests": 1760.0,
+        "moves": 255.2,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          7.937357954545455,
+          9.897727272727272
+        ]
+      },
+      "shortage": {
+        "fulfillment_pct": 60.823863636363626,
+        "wait_min": 10.876420454545455,
+        "empty_km": 152.6,
+        "utilization_pct": 79.5156280265453,
+        "net_per_hour": 3.9531070169399563,
+        "cost": 61.04,
+        "rides": 1070.5,
+        "requests": 1760.0,
+        "moves": 56.5,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          -0.8750000000000007,
+          -0.5965909090909094
+        ]
+      },
+      "optimal": {
+        "fulfillment_pct": 60.08522727272727,
+        "wait_min": 10.98721590909091,
+        "empty_km": 132.2,
+        "utilization_pct": 78.55157679204487,
+        "net_per_hour": 3.907934544603274,
+        "cost": 52.879999999999995,
+        "rides": 1057.5,
+        "requests": 1760.0,
+        "moves": 64.2,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "shock": {
+      "stay": {
+        "fulfillment_pct": 43.08888888888889,
+        "wait_min": 13.536666666666667,
+        "empty_km": 0.0,
+        "utilization_pct": 72.01537556625598,
+        "net_per_hour": 3.6007687783128,
+        "cost": 0.0,
+        "rides": 969.5,
+        "requests": 2250.0,
+        "moves": 0.0,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          7.528888888888889,
+          7.973555555555554
+        ]
+      },
+      "random": {
+        "fulfillment_pct": 43.30222222222223,
+        "wait_min": 13.504666666666665,
+        "empty_km": 686.0,
+        "utilization_pct": 72.37606186605285,
+        "net_per_hour": 3.5168855478786454,
+        "cost": 274.40000000000003,
+        "rides": 974.3,
+        "requests": 2250.0,
+        "moves": 255.2,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          6.453333333333331,
+          8.515777777777775
+        ]
+      },
+      "shortage": {
+        "fulfillment_pct": 50.63111111111111,
+        "wait_min": 12.405333333333331,
+        "empty_km": 152.6,
+        "utilization_pct": 84.61810961573161,
+        "net_per_hour": 4.208231096399273,
+        "cost": 61.04,
+        "rides": 1139.2,
+        "requests": 2250.0,
+        "moves": 56.5,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          0.11111111111111072,
+          0.3333333333333336
+        ]
+      },
+      "optimal": {
+        "fulfillment_pct": 50.84888888888889,
+        "wait_min": 12.372666666666666,
+        "empty_km": 132.2,
+        "utilization_pct": 84.98271965008198,
+        "net_per_hour": 4.22949168750513,
+        "cost": 52.879999999999995,
+        "rides": 1144.1,
+        "requests": 2250.0,
+        "moves": 64.2,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "scarce": {
+      "stay": {
+        "fulfillment_pct": 34.67045454545455,
+        "wait_min": 14.79943181818182,
+        "empty_km": 0.0,
+        "utilization_pct": 78.8593987792257,
+        "net_per_hour": 3.942969938961286,
+        "cost": 0.0,
+        "rides": 610.2,
+        "requests": 1760.0,
+        "moves": 0.0,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          1.4147727272727266,
+          2.2215909090909087
+        ]
+      },
+      "random": {
+        "fulfillment_pct": 34.903409090909086,
+        "wait_min": 14.764488636363637,
+        "empty_km": 678.2,
+        "utilization_pct": 79.43414556206986,
+        "net_per_hour": 3.7962135917860906,
+        "cost": 271.28000000000003,
+        "rides": 614.3,
+        "requests": 1760.0,
+        "moves": 249.8,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          0.9998579545454552,
+          2.1306818181818175
+        ]
+      },
+      "shortage": {
+        "fulfillment_pct": 36.88068181818181,
+        "wait_min": 14.467897727272728,
+        "empty_km": 59.6,
+        "utilization_pct": 83.89710294737128,
+        "net_per_hour": 4.179414497521582,
+        "cost": 23.840000000000003,
+        "rides": 649.1,
+        "requests": 1760.0,
+        "moves": 20.0,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          -0.6022727272727266,
+          -0.2670454545454547
+        ]
+      },
+      "optimal": {
+        "fulfillment_pct": 36.465909090909086,
+        "wait_min": 14.530113636363637,
+        "empty_km": 43.2,
+        "utilization_pct": 82.95844799616057,
+        "net_per_hour": 4.13674030655839,
+        "cost": 17.28,
+        "rides": 641.8,
+        "requests": 1760.0,
+        "moves": 20.8,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "traffic": {
+      "stay": {
+        "fulfillment_pct": 51.01704545454545,
+        "wait_min": 12.347443181818182,
+        "empty_km": 0.0,
+        "utilization_pct": 66.6961383388772,
+        "net_per_hour": 3.3348069169438603,
+        "cost": 0.0,
+        "rides": 897.9,
+        "requests": 1760.0,
+        "moves": 0.0,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          8.846590909090912,
+          9.244318181818182
+        ]
+      },
+      "random": {
+        "fulfillment_pct": 50.38068181818183,
+        "wait_min": 12.442897727272726,
+        "empty_km": 686.0,
+        "utilization_pct": 65.85730419215083,
+        "net_per_hour": 3.190947664183544,
+        "cost": 274.40000000000003,
+        "rides": 886.7,
+        "requests": 1760.0,
+        "moves": 297.4,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          8.613636363636365,
+          10.704545454545453
+        ]
+      },
+      "shortage": {
+        "fulfillment_pct": 60.1534090909091,
+        "wait_min": 10.976988636363636,
+        "empty_km": 139.8,
+        "utilization_pct": 78.63784638812953,
+        "net_per_hour": 3.9111207326859763,
+        "cost": 55.92,
+        "rides": 1058.7,
+        "requests": 1760.0,
+        "moves": 56.3,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          -0.40340909090909205,
+          0.32386363636363524
+        ]
+      },
+      "optimal": {
+        "fulfillment_pct": 60.07386363636364,
+        "wait_min": 10.988920454545454,
+        "empty_km": 132.2,
+        "utilization_pct": 78.53631300677031,
+        "net_per_hour": 3.9071723265072373,
+        "cost": 52.879999999999995,
+        "rides": 1057.3,
+        "requests": 1760.0,
+        "moves": 64.9,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "biased": {
+      "stay": {
+        "fulfillment_pct": 51.01704545454545,
+        "wait_min": 12.347443181818182,
+        "empty_km": 0.0,
+        "utilization_pct": 66.6961383388772,
+        "net_per_hour": 3.3348069169438603,
+        "cost": 0.0,
+        "rides": 897.9,
+        "requests": 1760.0,
+        "moves": 0.0,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          1.6646306818181813,
+          2.937500000000001
+        ]
+      },
+      "random": {
+        "fulfillment_pct": 51.09090909090909,
+        "wait_min": 12.336363636363636,
+        "empty_km": 686.0,
+        "utilization_pct": 66.7933304282553,
+        "net_per_hour": 3.2377489759887674,
+        "cost": 274.40000000000003,
+        "rides": 899.2,
+        "requests": 1760.0,
+        "moves": 255.2,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          1.3295454545454568,
+          3.227414772727273
+        ]
+      },
+      "shortage": {
+        "fulfillment_pct": 53.715909090909086,
+        "wait_min": 11.942613636363635,
+        "empty_km": 87.0,
+        "utilization_pct": 70.22519155662903,
+        "net_per_hour": 3.498329556740532,
+        "cost": 34.8,
+        "rides": 945.4,
+        "requests": 1760.0,
+        "moves": 35.6,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          -0.6988636363636352,
+          -0.051136363636364
+        ]
+      },
+      "optimal": {
+        "fulfillment_pct": 53.38636363636364,
+        "wait_min": 11.992045454545456,
+        "empty_km": 83.2,
+        "utilization_pct": 69.79679998263116,
+        "net_per_hour": 3.4774732008239773,
+        "cost": 33.279999999999994,
+        "rides": 939.6,
+        "requests": 1760.0,
+        "moves": 39.1,
+        "fallbacks": 0.0,
+        "optimizer_gain_pp_95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "checks": 9800,
+  "violations": 0,
+  "policy_ms_p50_p95": {
+    "stay": [
+      0.0117,
+      0.022954999999999972
+    ],
+    "random": [
+      0.37139999999999995,
+      0.7704749999999999
+    ],
+    "shortage": [
+      0.0772,
+      0.38225499999999996
+    ],
+    "optimal": [
+      5.70925,
+      9.8345
+    ]
+  }
+}

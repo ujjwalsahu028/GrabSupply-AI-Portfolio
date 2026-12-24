@@ -1,0 +1,159 @@
+{
+  "plan": {
+    "predictions": [
+      {
+        "zone": 41,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 5.564217189813516,
+        "model": "boost-v1",
+        "fallback": null
+      },
+      {
+        "zone": 74,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 19.823210368626164,
+        "model": "boost-v1",
+        "fallback": null
+      },
+      {
+        "zone": 75,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 11.767968767203554,
+        "model": "boost-v1",
+        "fallback": null
+      },
+      {
+        "zone": 166,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 4.135997984960585,
+        "model": "boost-v1",
+        "fallback": null
+      }
+    ],
+    "target_type": "Observed pickup proxy only. Latent demand unknown.",
+    "synthetic": true,
+    "policy": "optimal-v1",
+    "fallback": null,
+    "moves": {
+      "41>74": 6,
+      "166>75": 1
+    },
+    "post": [
+      8,
+      7,
+      3,
+      4
+    ],
+    "cost_cu": 5.6000000000000005,
+    "constraints_valid": true,
+    "solver_ms": 28.843800000686315
+  },
+  "evaluation": {
+    "predictions": [
+      {
+        "zone": 41,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 5.564217189813516,
+        "model": "boost-v1",
+        "fallback": null
+      },
+      {
+        "zone": 74,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 19.823210368626164,
+        "model": "boost-v1",
+        "fallback": null
+      },
+      {
+        "zone": 75,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 11.767968767203554,
+        "model": "boost-v1",
+        "fallback": null
+      },
+      {
+        "zone": 166,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 4.135997984960585,
+        "model": "boost-v1",
+        "fallback": null
+      }
+    ],
+    "target_type": "Observed pickup proxy only. Latent demand unknown.",
+    "metrics": {
+      "feature_tv": 0.0,
+      "prediction_tv": 0.25,
+      "zone_gap_pp": 70.0,
+      "group_gap_pp": 40.0,
+      "participation": 0.6875,
+      "cost": 2.4000000000000004,
+      "net_hour": 4.036363636363636,
+      "alerts": [
+        "zone_gap_pp",
+        "group_gap_pp"
+      ],
+      "mae": 2.3228485776509546,
+      "rmse": 2.498993934690368,
+      "wape": 29.035607220636933
+    }
+  },
+  "stress": {
+    "feature_tv": 1.0,
+    "prediction_tv": 0.5,
+    "zone_gap_pp": 70.0,
+    "group_gap_pp": 40.0,
+    "participation": 0.6875,
+    "cost": 2.4000000000000004,
+    "net_hour": 4.036363636363636,
+    "alerts": [
+      "feature_tv",
+      "prediction_tv",
+      "zone_gap_pp",
+      "group_gap_pp"
+    ],
+    "mae": 6.184607860533411,
+    "rmse": 6.220700715171188,
+    "wape": 77.30759825666765
+  },
+  "forecast_p50_p95_ms": [
+    7.010750000063126,
+    9.658699999818054
+  ],
+  "plan_p50_p95_ms": [
+    13.009199999942211,
+    16.772599999967497
+  ],
+  "fallback": {
+    "predictions": [
+      {
+        "zone": 41,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 4.0,
+        "model": "mean4-v1",
+        "fallback": "missing"
+      },
+      {
+        "zone": 74,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 20.0,
+        "model": "mean4-v1",
+        "fallback": "missing"
+      },
+      {
+        "zone": 75,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 12.0,
+        "model": "mean4-v1",
+        "fallback": "missing"
+      },
+      {
+        "zone": 166,
+        "target": "2024-12-25T09:00:00",
+        "pickups": 3.0,
+        "model": "mean4-v1",
+        "fallback": "missing"
+      }
+    ],
+    "target_type": "Observed pickup proxy only. Latent demand unknown."
+  }
+}

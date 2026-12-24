@@ -1,0 +1,12 @@
+{
+  "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-01.parquet",
+  "seed": 42,
+  "zones": [
+    41,
+    74,
+    75,
+    166
+  ],
+  "drivers_per_zone": 15,
+  "activation": 0.6
+}
