@@ -1,4 +1,14 @@
 # Phase 7 | Local research assistant
+
+## Public replay
+
+[Launch the Streamlit dashboard](https://grabsupply-ai-portfolio-anktvz98dfxtr3asf536pd.streamlit.app/). Streamlit Community Cloud runs [dashboard/app.py](../dashboard/app.py) on main using the [dashboard dependencies](../dashboard/requirements.txt). No API server or secret is needed. Use the top-left sidebar on narrow screens. The time selector is New York local time.
+
+If Streamlit reports that the app is asleep, select **Yes, get this app back up!** and wait for the four zone cards to appear.
+
+Anonymous Chrome checks covered the four-zone brief at desktop and mobile widths, all six question views and the JSON evidence download. The historical window is December 25–31, 2024. Change the synthetic roster to explore alternatives. No dispatch or payment is sent.
+
+## Research provenance
 The service was verified with 45 tests, Ruff, notebook 09, FastAPI smoke testing and historical forecast parity. No external LLM use was authorized. The application uses deterministic Python tools with no provider calls or token charges.
 
 ## Trust boundary
